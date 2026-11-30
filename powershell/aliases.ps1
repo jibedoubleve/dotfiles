@@ -24,7 +24,7 @@ Set-Alias csr    csharprepl.exe
 function halt { shutdown -s -t 0 }
 function logoff { shutdown /l }
 function dch { dc -C --no-splash -T $(Get-Location) }
-function ghb { gh browse }
+function ghb($issue) { gh browse $issue }
 function fnd($query) {
     fd $query `
         --type file `
