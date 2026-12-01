@@ -21,10 +21,10 @@
 	path = $HOME/.config/delta/themes/catppuccin.gitconfig
 
 [delta]
-    navigate = true # use n and N to move between diff sections
-    line-numbers=true
-    side-by-side=true
-    features = catppuccin-mocha
+    navigate     = true # use n and N to move between diff sections
+    line-numbers = true
+    side-by-side = true
+    features     = catppuccin-mocha
     syntax-theme = Catppuccin Mocha
 
 [merge]
@@ -43,4 +43,4 @@
 	p     = pull
 	purge = !git branch --verbose | grep '\\[gone\\]' | awk '{ print $1 }' | xargs git branch --delete --force
 	s     = status -s
-    fu = "!git add .  && git log -n 50 --pretty=format:'%h %s' --no-merges | fzf --height=99% | awk '{print $1}' | xargs -r -o git commit --fixup"
+    fu    = "!git add .  && git log -n 50 --pretty=format:'%h %s' --no-merges | fzf --height=99% | awk '{print $1}' | xargs -r -o git commit --fixup"
