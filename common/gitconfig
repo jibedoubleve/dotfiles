@@ -39,7 +39,7 @@
 	co    = checkout	
 	graph = log --graph --oneline -20
 	paf   = fetch --prune --all
-	lol   = log --oneline -15	
+	lol   = log --oneline -30	
 	p     = pull
 	purge = !git branch --verbose | grep '\\[gone\\]' | awk '{ print $1 }' | xargs git branch --delete --force
 	s     = status -s
