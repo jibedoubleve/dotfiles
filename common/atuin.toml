@@ -19,10 +19,10 @@ local_timeout = 2
 
 ## Key bindings installed by `atuin init`
 bind_ctrl_r = true
-bind_up_arrow = true
+bind_up_arrow = false              # Up arrow stays with the shell, atuin is on Ctrl-R only
 
 ## Search
-search_mode = "fuzzy"
+search_mode = "fulltext"
 search_mode_shell_up_key_binding = "fuzzy"
 filter_mode = "global"
 filter_mode_shell_up_key_binding = "global"
@@ -30,21 +30,21 @@ workspaces = true
 
 ## UI
 style = "compact"
-inline_height = 40
+inline_height = 15
 inline_height_shell_up_key_binding = 0
-invert = false
+invert = true
 show_preview = true
 max_preview_height = 4
 show_help = true
-show_tabs = true
+show_tabs = false
 show_whats_new = true
 auto_hide_height = 8
-show_numeric_shortcuts = true
+show_numeric_shortcuts = false
 ctrl_n_shortcuts = false
 prefers_reduced_motion = false
 
 ## Editing behaviour
-enter_accept = true                 # Enter runs the command, Tab puts it in the prompt
+enter_accept = false                # Enter and Tab both put the command in the prompt
 exit_mode = "return-original"
 command_chaining = false
 keymap_mode = "emacs"
@@ -75,8 +75,8 @@ ignored_commands = []
 
 [keys]
 scroll_exits = true
-exit_past_line_start = true
-accept_past_line_end = true
+exit_past_line_start = false
+accept_past_line_end = false
 accept_past_line_start = false
 accept_with_backspace = false
 
