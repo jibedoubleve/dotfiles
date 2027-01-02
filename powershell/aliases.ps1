@@ -8,8 +8,6 @@ Set-Alias c      "codium"
 Set-Alias code   "codium"
 Set-Alias g      git
 Set-Alias dn     dotnet
-Set-Alias rider  rider64.exe
-Set-Alias rr     rider64.exe
 Set-Alias lg     lazygit.exe
 Set-Alias aws    Invoke-Aws
 Set-Alias btop   "C:\_Tools\btop4win\btop4win.exe"
